@@ -1,0 +1,1564 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+img{
+    max-width: 100%;
+}
+button{
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+}
+body{
+    background: rgba(244, 244, 244, 1);
+}
+.container{
+    max-width: 1380px;
+    margin: 0 auto;
+}
+.header{
+    background-image: url("../img/Rectangle 3.png");
+    padding-top: 30px;
+}
+.header__block{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header__menu{
+    display: flex;
+    gap: 20px;
+}
+.header__item{
+    color: rgba(200, 191, 191, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 33px;
+    text-align: left;
+}
+.header__item.active{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 33px;
+    text-align: left;
+}
+.header__btn{
+    color: rgba(250, 171, 52, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 35px;
+    padding: 19px 35px;
+    border-radius: 50px;
+    text-align: left;
+    border: none;
+}
+
+/*header end*/
+
+.first{
+    background-image: url("../img/Rectangle 3.png");
+    padding-top: 74px;
+    padding-bottom: 97px;
+}
+.first__over__title{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 41px;
+    text-align: left;
+}
+.first__title{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 135px;
+    font-weight: 700;
+    line-height: 108px;
+    text-align: left;
+    margin-top: 20px;
+}
+.first__circle{
+    width: 218px;
+    height: 218px;
+    background: rgba(250, 171, 52, 1);
+    border-radius: 50%;
+    margin-top: 36px;
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 47px;
+    text-align: center;
+    position: relative;
+}
+.span{
+    font-size: 85px;
+    position: absolute;
+    left: 25px;
+    bottom: 130px;
+}
+.span2{
+    position: absolute;
+    left: 20px;
+    bottom: 50px;
+}
+.first__block__circle{
+    display: flex;
+}
+.first__text{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 47px;
+    font-weight: 700;
+    line-height: 47px;
+    text-align: left;
+    margin-top: 87px;
+    margin-left: 17px;
+}
+.first__btn{
+    color: rgba(250, 171, 52, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 44px;
+    text-align: left;
+    padding: 22px 40px;
+    border-radius: 50px;
+    border: none;
+    margin-top: 45px;
+    margin-left: 230px;
+}
+.first__main__block{
+    display: flex;
+}
+.first__img{
+    position: absolute;
+    top: -20px;
+}
+
+/*first end*/
+
+.second__menu {
+    font-family: 'Roboto', sans-serif;
+}
+.second__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.second__card {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 30px;
+    min-height: 450px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.second__card--large {
+    background-image: url("../img/unsplash_I7A_pHLcQK8.jpg");
+}
+
+.second__column {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+.second__card--chips {
+    background-image: url("../img/unsplash_Uf0aVyl5C70.png");
+}
+
+.second__card--farmhouse {
+    background-image: url("../img/unsplash_plQyJs4xPE01.png");
+}
+
+/* Стили бейджиков с ценой */
+.second__badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.second__badge--white { background-color: #ffffff; color: #333333; }
+.second__badge--orange { background-color: #ff9900; color: #ffffff; }
+.second__badge--green { background-color: #00a651; color: #ffffff; }
+
+.second__badge-text {
+    font-size: 11px;
+    text-transform: lowercase;
+}
+
+.second__badge-price {
+    font-size: 22px;
+}
+
+/* Контент внутри карточек */
+.second__content {
+    color: #ffffff;
+    z-index: 1;
+}
+
+.second__label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Изменение цвета подзаголовка для карточки фри, как на макете */
+.second__card--chips .second__label {
+    color: #dddddd;
+}
+
+.second__title {
+    margin: 0 0 15px 0;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.2;
+    max-width: 80%;
+}
+
+/* Стили кнопок */
+.second__button {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #ff9900;
+    text-decoration: none;
+    padding: 8px 24px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: opacity 0.2s ease;
+}
+@media (max-width: 768px) {
+    .second__container {
+        grid-template-columns: 1fr;
+    }
+    .second__card--large {
+        min-height: 350px;
+    }
+}
+
+/*second end*/
+
+.third{
+    background-image: url("../img/Rectangle 14.png");
+}
+.third__title{
+    color: rgba(250, 171, 52, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 49px;
+    font-weight: 700;
+    line-height: 71px;
+    text-align: center;
+}
+.third__subtitle{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 100px;
+    font-weight: 400;
+    line-height: 92px;
+    text-align: center;
+    margin-top: 5px;
+}
+.third__block__burger{
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+.third__text{
+    font-family: "Roboto",sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 59px;
+    text-align: left;
+}
+
+.third__ingredients-section {
+    padding: 60px 20px;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    overflow: hidden;
+}
+.third__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 30px;
+}
+.third__column {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    gap: 80px;
+}
+
+
+.third__column--left {
+    text-align: right;
+}
+
+.third__column--right {
+    text-align: left;
+}
+
+
+.third__title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+
+.third__highlight {
+    color: #ff7a00;
+}
+
+.third__text {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #e0e0e0;
+    max-width: 300px;
+    display: inline-block;
+}
+.third__burger-images {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.third__image-top,
+.third__image-bottom {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+.third__image-bottom {
+    margin-top: -2px;
+}
+@media (max-width: 768px) {
+    .third__container {
+        grid-template-columns: 1fr;
+    }
+
+    .third__column--left,
+    .third__column--right {
+        text-align: center;
+        gap: 40px;
+    }
+
+    .third__burger-images {
+        grid-row: first;
+        margin-bottom: 30px;
+    }
+
+    .third__text {
+        max-width: 100%;
+    }
+}
+.third__title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+/*third end*/
+
+.four{
+    background: rgba(255, 255, 255, 1);
+    padding-bottom: 250px;
+}
+.four__title{
+    color: rgba(250, 171, 52, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 49px;
+    font-weight: 700;
+    line-height: 71px;
+    text-align: center;
+}
+.four__subtitle{
+    color: rgba(77, 77, 77, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 100px;
+    font-weight: 400;
+    line-height: 92px;
+    text-align: center;
+}
+.card__block{
+    display: flex;
+    gap: 90px;
+}
+.card{
+    padding: 128px 60px 89px 56px;
+    border-radius: 15px;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    background: rgba(255, 255, 255, 1);
+    margin-top: 378px;
+    position: relative;
+}
+.card__title{
+    color: rgba(0, 0, 0, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 45px;
+    text-align: center;
+}
+.card__price{
+    color: rgba(201, 0, 0, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 34px;
+    text-align: center;
+    margin-top: 19px;
+}
+.card__text{
+    color: rgba(0, 0, 0, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21px;
+    text-align: center;
+    margin-top: 23px;
+}
+.card__img{
+    position: absolute;
+    bottom: 250px;
+    left: 70px;
+}
+.card__img2{
+    position: absolute;
+    bottom: -40px;
+    left: 38%;
+    cursor: pointer;
+}
+.card__img3{
+    position: absolute;
+    bottom: 280px;
+    left: 70px;
+}
+.card__img4{
+    position: absolute;
+    bottom: 290px;
+    left: 70px;
+}
+.card__img5{
+    position: absolute;
+    bottom: 270px;
+    left: 0;
+}
+.card__img6{
+    position: absolute;
+    bottom: 250px;
+    left: 0;
+}
+.five {
+    font-family: "Inter", sans-serif;
+    padding: 80px 0;
+    background-image: url("../img/people.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: white;
+}
+.e{
+    background-color: white;
+    position: relative;
+    bottom: 200px;
+}
+.five__header {
+    margin-bottom: 60px;
+}
+
+.five__subtitle {
+    color: rgba(216, 130, 0, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 59px;
+    text-align: center;
+    padding-top: 119px;
+}
+
+.five__title {
+    color: #444;
+    font-size: 42px;
+    font-weight: normal;
+    letter-spacing: -1px;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.five__grid {
+    display: flex;
+    align-items: flex-start;
+
+}
+
+.five__col-left {
+    flex: 1.1;
+    padding-right: 60px;
+}
+
+.five__col-right {
+    flex: 0.9;
+    padding-left: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.five__divider {
+    width: 1px;
+    background-color: #e0e0e0;
+    align-self: stretch;
+}
+
+.five__user {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.five__avatar {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #eaeaea;
+}
+
+.five__user-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.five__name {
+    font-weight: bold;
+    color: #333;
+    font-size: 16px;
+}
+
+.five__reviews-count {
+    font-size: 13px;
+    color: #999;
+}
+
+.five__stars {
+    color: #f1c40f;
+    font-size: 13px;
+    margin-bottom: 25px;
+    letter-spacing: 4px;
+}
+
+.five__date {
+    color: #bbb;
+    font-size: 13px;
+    margin-left: 15px;
+    letter-spacing: 0;
+}
+
+.five__text2 {
+    color: rgba(201, 0, 0, 1);
+    font-family: "Inter",sans-serif;
+    font-size: 39px;
+    font-weight: 500;
+    line-height: 47px;
+    text-align: justify;
+}
+
+.five__text--highlight {
+    color: #d15b47;
+    font-size: 22px;
+    line-height: 1.6;
+    font-weight: normal;
+}
+
+.five__logos {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 100px;
+    padding-bottom: 124px;
+}
+@media (max-width: 992px) {
+    .five__grid {
+        flex-direction: column;
+    }
+    .five__col-left {
+        padding-right: 0;
+        margin-bottom: 50px;
+    }
+    .five__col-right {
+        padding-left: 0;
+        gap: 50px;
+    }
+    .five__divider {
+        display: none;
+    }
+    .five__logos {
+        margin-top: 60px;
+        gap: 50px;
+    }
+}
+
+/*five end*/
+
+.six{
+    background-color: rgba(196, 196, 196, 1);
+}
+.six__title{
+    color: rgba(216, 130, 0, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 59px;
+    text-align:center;
+    margin-top: 100px;
+}
+.six__subtitle{
+    color: rgba(77, 77, 77, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 87px;
+    font-weight: 400;
+    line-height: 102px;
+    text-align: center;
+}
+.six__card__title{
+    color: rgba(0, 0, 0, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 37px;
+    font-weight: 500;
+    line-height: 43px;
+    text-align: center;
+}
+.six__card__text{
+    color: rgba(201, 0, 0, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 37px;
+    font-weight: 500;
+    line-height: 43px;
+    text-align: center;
+}
+.six__block__card{
+    display: flex;
+    margin-top: 147px;
+}
+.six__card{
+    display: flex;
+    flex-direction: column;
+}
+.block__svg{
+    text-align: center;
+}
+.six__svg{
+    margin-top: 41px;
+    margin-bottom: 39px;
+}
+.six__card__text{
+    margin-top: 39px;
+}
+
+/*six end*/
+
+.Services__block{
+    display: flex;
+    justify-content: space-between;
+}
+.Service__title{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 45px;
+    text-align: center;
+    margin-top: 40px;
+}
+.Services{
+    background: rgba(250, 171, 52, 1);
+    padding-top: 100px;
+    margin-top: 200px;
+}
+.Service__text{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 38px;
+    text-align: center;
+    margin-top: 29px;
+}
+.Services__block{
+    position: relative;
+    bottom: 200px;
+}
+.Service__card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Services end*/
+
+.discount{
+    padding-top: 164px;
+    padding-bottom: 196px;
+    background: linear-gradient(180.00deg, rgba(0.53, 126.44, 13.12, 1) 0%,rgba(47.94, 149.81, 0, 1) 100%);
+}
+.discount__title{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 93px;
+    font-weight: 800;
+    line-height: 112px;
+    text-align: center;
+}
+.discount__block{
+    display: flex;
+}
+.discount__text{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 56px;
+    text-align: center;
+    margin-top: 10px;
+}
+.google__block{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+    margin-top: 80px;
+}
+
+/*discount end*/
+
+.footer{
+    padding: 33px;
+}
+.footer__item{
+    color: rgba(65, 65, 65, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 33px;
+    text-align: left;
+}
+.footer__menu{
+    display: flex;
+    gap: 30px;
+}
+.footer__block{
+    display: flex;
+    justify-content: space-between;
+}
+.line{
+    width: 1366px;
+    height: 0;
+    border: 1px solid rgba(0, 0, 0, 1);
+    margin-top: 59px;
+    margin-bottom: 48px;
+}
+.block__line{
+    display: flex;
+    justify-content: center;
+
+}
+.footer__text{
+    color: rgba(65, 65, 65, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 23px;
+    text-align: left;
+}
+.footer__block2{
+    display: flex;
+    justify-content: space-between;
+}
+.footer__link{
+    color: rgba(65, 65, 65, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 33px;
+    text-align: right;
+    text-decoration: underline rgba(65, 65, 65, 1);  ;
+}
+
+/*footer end*/
+
+.our__menu{
+    background: linear-gradient(180.00deg, rgba(0.53, 126.44, 13.12, 1) 0%,rgba(0.53, 126.44, 13.12, 1) 100%);
+    padding-top: 190px;
+    padding-bottom: 301px;
+}
+.our__title{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 108px;
+    text-align: center;
+}
+.our__subtitle{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 135px;
+    font-weight: 700;
+    line-height: 108px;
+    text-align: center;
+    margin-top: 50px;
+}
+.four__title2{
+    color: rgba(250, 171, 52, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 49px;
+    font-weight: 700;
+    line-height: 71px;
+    text-align: center;
+    margin-top: 100px;
+}
+
+/*our end*/
+
+.foods{
+    padding-bottom: 128px;
+}
+.dash{
+    width: 675px;
+    height: 0;
+    border: 3px dashed rgba(151, 151, 151, 1);
+}
+.foods__block{
+    margin-top: 211px;
+}
+.foods__menu{
+    display: flex;
+    margin-top: 45px;
+    margin-bottom: 29px;
+}
+.foods__title{
+    color: rgba(0, 0, 0, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 92px;
+    text-align: left;
+    margin-left: 18px;
+}
+.foods__text{
+    color: rgba(65, 65, 65, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 92px;
+    text-align: left;
+    margin-left: 18px;
+}
+.foods__title__block{
+    display: flex;
+    flex-direction: column;
+}
+.foods__img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.foods__main__block{
+    display: flex;
+    gap: 204px;
+    justify-content: center;
+}
+.foods__price{
+    color: rgba(201, 0, 0, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 92px;
+    margin-left: 100px;
+}
+
+/*foods end*/
+
+.second__menu {
+    font-family: 'Roboto', sans-serif;
+}
+.second__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.second__card2 {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 30px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.second__card--large2 {
+    background-image: url("../img/blakbuger.png");
+}
+
+.second__column {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+.second__card--chips2 {
+    background-image: url("../img/burgerpotato.png");
+}
+
+.second__card--farmhouse2 {
+    background-image: url("../img/framburge.png");
+}
+
+/* Стили бейджиков с ценой */
+.second__badge2 {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.second__badge--white { background-color: #ffffff; color: #333333; }
+.second__badge--orange { background-color: #ff9900; color: #ffffff; }
+.second__badge--green { background-color: #00a651; color: #ffffff; }
+
+.second__badge-text {
+    font-size: 11px;
+    text-transform: lowercase;
+}
+
+.second__badge-price {
+    font-size: 22px;
+}
+
+/* Контент внутри карточек */
+.second__content {
+    color: #ffffff;
+    z-index: 1;
+}
+
+.second__label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Изменение цвета подзаголовка для карточки фри, как на макете */
+.second__card--chips .second__label {
+    color: #dddddd;
+}
+
+.second__title {
+    margin: 0 0 15px 0;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.2;
+    max-width: 80%;
+}
+
+/* Стили кнопок */
+.second__button2 {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #ff9900;
+    text-decoration: none;
+    padding: 8px 24px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: opacity 0.2s ease;
+}
+@media (max-width: 768px) {
+    .second__container {
+        grid-template-columns: 1fr;
+    }
+    .second__card--large {
+        min-height: 350px;
+    }
+}
+
+/*second end*/
+
+.about__food{
+    background-image: url("../img/unsplash_NkwNp3ho-Qw.png");
+    padding: 213px  192px 159px 190px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.81);
+}
+.about__food {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.81), rgba(0, 0, 0, 0.81));
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+.about__title{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 100px;
+    font-weight: 700;
+    line-height: 108px;
+    text-align: center;
+}
+.about__subtitle{
+    margin-top: 76px;
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 60px;
+    text-align: center;
+}
+.about__text{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 60px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+/*about end*/
+
+.Services2{
+    background: rgba(250, 171, 52, 1);
+    padding-top: 100px;
+}
+
+
+
+.how__to__get__started{
+    padding-top: 106px;
+}
+.how__title{
+    color: rgba(77, 77, 77, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 100px;
+    font-weight: 400;
+    line-height: 92px;
+    text-align: center;
+}
+.how__text{
+    color: rgba(65, 65, 65, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 49px;
+    text-align: center;
+    margin-top: 50px;
+}
+.how__button{
+    color: rgba(250, 171, 52, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 44px;
+    text-align: center;
+    border-radius: 50px;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    background: rgba(255, 255, 255, 1);
+    padding: 22px 40px;
+    border: none;
+    margin-top: 36px;
+}
+.how__card{
+    display: flex;
+    flex-direction: column;
+}
+.how__block{
+    display: flex;
+    gap: 30px;
+    padding-top: 50px;
+}
+
+/*how end*/
+
+.passionate{
+    background-image: url("../img/doubleburger.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 213px 192px 200px 190px;
+    margin-top: 100px;
+}
+.passionate__title{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 100px;
+    font-weight: 700;
+    line-height: 108px;
+    text-align: center;
+    margin-top: 213px;
+}
+.passionate__text{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 60px;
+    text-align: center;
+    margin-top: 86px;
+}
+.passionate__btn{
+    color: rgba(250, 171, 52, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 44px;
+    text-align: center;
+    padding: 22px 40px;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 1);
+    border: none;
+    margin-top: 131px;
+}
+.o{
+    display: flex;
+    justify-content: center;
+}
+
+/*passionate end*/
+
+.six__card__title2{
+    color: rgba(0, 0, 0, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 41px;
+    text-align: center;
+    margin-top: 43px;
+}
+.six__card__text2{
+    color: rgba(0, 0, 0, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 35px;
+    text-align: center;
+    margin-top: 47px;
+}
+.six__card__btn{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 44px;
+    text-align: center;
+    padding: 8px 66px;
+    border-radius: 50px;
+    background: rgba(1, 126, 13, 1);
+    margin-top: 55px;
+    border: none;
+}
+.six__img{
+    width: 438px;
+    height: 569px;
+}
+
+/*six end*/
+
+.little__about {
+    padding: 68px 29px 31px 30px;
+    text-align: center;
+    background-color: #ffffff;
+}
+.little__title {
+    color: rgba(77, 77, 77, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 100px;
+    font-weight: 400;
+    line-height: 92px;
+    text-align: center;
+}
+
+.little__box {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.little__col {
+    margin-top: 182px;
+}
+
+.little__sub {
+    color: rgba(250, 171, 52, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 100px;
+    font-weight: 400;
+    line-height: 92px;
+    text-align: center;
+}
+
+.little__text {
+    color: rgba(0, 0, 0, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 48px;
+    text-align: left;
+    margin-top: 37px;
+}
+
+.little__line {
+    margin-top: 71px;
+    border: 1px solid rgba(77, 77, 77, 1);
+}
+
+/*contact end*/
+
+.contact {
+    padding: 112px 29px 82px 29px;
+    background-color: #f5f5f5;
+}
+
+.contact__wrap {
+    display: flex;
+    gap: 50px;
+}
+
+.contact__info, .contact__form {
+    flex: 1;
+}
+
+.contact__title {
+    color: rgba(65, 65, 65, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 90px;
+    font-weight: 700;
+    line-height: 44px;
+    text-align: left;
+}
+
+.contact__item {
+    color: rgba(65, 65, 65, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 44px;
+    text-align: left;
+    margin-top: 20px;
+}
+.contact__item2{
+    margin-top: 55px;
+    color: rgba(65, 65, 65, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 44px;
+    text-align: left;
+}
+.contact__hours__title {
+    color: rgba(65, 65, 65, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 45px;
+    font-weight: 700;
+    line-height: 44px;
+    text-align: left;
+    margin-top: 60px;
+}
+
+.contact__time {
+    color: rgba(65, 65, 65, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 44px;
+    text-align: left;
+    margin-top: 4px;
+}
+
+.contact__row {
+    display: flex;
+    gap: 20px;
+}
+
+.contact__group {
+    flex: 1;
+    margin-bottom: 20px;
+}
+
+.contact__label {
+    font-family: "Roboto",sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 44px;
+    text-align: left;
+}
+
+.contact__input, .contact__area {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 20px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    font-size: 14px;
+    outline: none;
+}
+
+.contact__area {
+    height: 120px;
+    resize: none;
+    border-radius: 10px;
+}
+
+.contact__btn {
+    color: rgba(250, 171, 52, 1);
+    font-family: "Roboto",sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 44px;
+    text-align: center;
+    padding: 8px 66px;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 1);
+    border: none;
+}
+
+
+
+
+
+.map{
+    margin-top: 79px;
+}
+.header__burger{
+    display: none;
+    width: 100px;
+    cursor: pointer;
+}
+
+/*adaptive start*/
+
+@media screen and (max-width:1210px) {
+    .header__menu{
+        display: none;
+    }
+    .header__burger{
+        display: flex;
+    }
+    .header__menu.active{
+        display: flex;
+        flex-direction: column;
+        background-color: rgba(38, 153, 42, 0.91);
+        padding: 5px;
+        border-radius: 8px;
+
+    }
+}
+@media screen and (max-width:692px) {
+    .header__block{
+        flex-direction: column;
+        gap: 25px;
+    }
+}
+@media screen and (max-width:481px) {
+    .first__title{
+        font-size: 80px;
+    }
+}
+@media screen and (max-width:448px) {
+    .first__btn{
+        margin-left: 0;
+    }
+}
+@media screen and (max-width:368px) {
+    .first__block__circle{
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:895px) {
+    .card__block{
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:546px) {
+    .five__logos{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media screen and (max-width:722px) {
+    .six__block__card{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media screen and (max-width:584px) {
+    .Services__block{
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:851px) {
+    .discount__block{
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:786px) {
+    .footer__block{
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:734px) {
+    .footer__menu{
+        flex-direction: column;
+    }
+    .google__block{
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:486px) {
+    .third__subtitle{
+        font-size: 50px;
+    }
+}
+@media screen and (max-width:337px) {
+    .four__subtitle{
+        font-size: 50px;
+    }
+}
+@media screen and (max-width:448px) {
+    .discount__title{
+        font-size: 40px;
+    }
+}
+@media screen and (max-width:403px) {
+    .four__subtitle{
+        font-size: 50px;
+    }
+}
+@media screen and (max-width:1133px) {
+    .foods__main__block{
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+@media screen and (max-width:410px) {
+    .foods__menu{
+        display: flex;
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:510px) {
+    .about__title{
+        font-size: 40px;
+    }
+    .about__subtitle{
+        font-size: 25px;
+    }
+}
+@media screen and (max-width:909px) {
+    .how__block{
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+@media screen and (max-width:707px) {
+    .passionate__title{
+        font-size: 50px;
+    }
+}
+@media screen and (max-width:474px) {
+    .passionate__text{
+        font-size: 30px;
+    }
+}
+@media screen and (max-width:450px) {
+    .passionate__title{
+        font-size: 30px;
+    }
+}
+@media screen and (max-width:639px) {
+    .little__box{
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:343px) {
+    .little__sub{
+        font-size: 50px;
+    }
+}
+@media screen and (max-width:642px) {
+    .contact__wrap{
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:354px) {
+    .contact__item{
+        font-size: 20px;
+    }
+}
+@media screen and (max-width:365px) {
+    .contact__title{
+        font-size: 50px;
+    }
+}
+@media screen and (max-width:779px) {
+    .our__subtitle{
+        font-size: 60px;
+    }
+}
+@media screen and (max-width:1210px) {
+    .first__img{
+        display: none;
+    }
+}
+
+
+
